@@ -754,7 +754,7 @@
       tourCaption.textContent = caption;
       breakdown.replaceChildren(...calculation.lines.map(renderLine));
       copiedText = [
-        <p class="hint" style="margin: 0 0 1rem">Демонстрационная версия. Цены приведены для примера.</p><noscript>,
+        `Демонстрационный расчёт стоимости тура · ${caption}`,
         '',
         ...calculation.lines.map((line) => `${line.name} — ${money(line.amount)}${line.detail ? `\n${line.detail}` : ''}`),
         '',
